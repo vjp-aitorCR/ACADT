@@ -6,10 +6,10 @@
 
     <!-- ACADT · RA3 · CE c, d, e, g: mapeo, operaciones y transacciones -->
     <groupId>com.iesvjp</groupId>
-    <artifactId>plantilla-orm-02</artifactId>
+    <artifactId>acadt-ra3-p2-e1</artifactId>
     <version>1.0</version>
     <packaging>jar</packaging>
-    <name>Plantilla ORM 02 · Entidades, valores y ciclo de vida</name>
+    <name>ACADT RA3 P2 E1</name>
 
     <properties>
         <!-- Se compila para Java 17 (Eclipse 2023-09 no admite el nivel 21) y se ejecuta con el JDK 21 -->
@@ -47,7 +47,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.5.0</version>
                 <configuration>
-                    <mainClass>com.iesvjp.orm.App</mainClass>
+                    <mainClass>com.iesvjp.orm.AltaEnvios</mainClass>
                 </configuration>
             </plugin>
         </plugins>

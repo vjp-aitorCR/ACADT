@@ -6,7 +6,7 @@ import java.io.UncheckedIOException;
 import java.util.Properties;
 
 import com.iesvjp.orm.modelo.Direccion;
-import com.iesvjp.orm.modelo.Estudiante;
+import com.iesvjp.orm.modelo.Envio;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;
@@ -27,7 +27,7 @@ import jakarta.persistence.PersistenceUnitTransactionType;
  */
 public final class JPAUtil {
 
-    private static final String UNIDAD_PERSISTENCIA = "plantillaORM";
+    private static final String UNIDAD_PERSISTENCIA = "enviosORM";
     private static final String FICHERO_CONFIGURACION = "/jpa.properties";
 
     private static final EntityManagerFactory EMF = crearEntityManagerFactory();
@@ -40,7 +40,7 @@ public final class JPAUtil {
                 .provider("org.hibernate.jpa.HibernatePersistenceProvider")
                 .transactionType(PersistenceUnitTransactionType.RESOURCE_LOCAL)
                 // Entidades gestionadas: añadir aquí cada clase @Entity nueva
-                .managedClass(Estudiante.class)
+                .managedClass(Envio.class)
                 // Clases embebibles (@Embeddable) que usan las entidades
                 .managedClass(Direccion.class);
 
